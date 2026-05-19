@@ -1,0 +1,5 @@
+# Created at 2026-05-19T12:54:37.352
+Boot Manifest-JAR contains absolute paths in classpath 'D:\FMI\Master\Anul II\Sem II\TSBDTS\BDTS_Nicola_George_Proiect_TSBDTS\PasswordValidator\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
